@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./jsx-runtime-DeHZSEgm.js";import{n,t as r}from"./ScreenTitleRow-BKakq9iW.js";var i,a,o,s,c;function l(){return(l=e((()=>{n(),i=t(),a={title:`Molecules/Screen Title Row`,component:r,parameters:{layout:`fullscreen`},decorators:[e=>(0,i.jsx)(`div`,{style:{width:393,background:`var(--color-bg-app)`,minHeight:120,fontFamily:`var(--font-family)`},children:(0,i.jsx)(e,{})})]},o={margin:0,fontSize:`var(--type-title-size)`,fontWeight:`var(--type-title-weight)`,lineHeight:`var(--type-title-line-height)`,letterSpacing:`var(--type-title-tracking)`},s={args:{children:(0,i.jsx)(`h1`,{style:o,children:`Your stack`})}},c=[`TitleOnly`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  args: {
+    children: <h1 style={h1}>Your stack</h1>
+  }
+}`,...s.parameters?.docs?.source},description:{story:`The title line. The Settings button was removed 2026-11-22 (it is a nav tab now).`,...s.parameters?.docs?.description}}}})))()}l();export{s as TitleOnly,c as __namedExportsOrder,a as default};

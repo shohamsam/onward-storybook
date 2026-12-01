@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";function t(e,t){let n=e.trim().toLowerCase(),r=parseFloat(n);return Number.isFinite(r)?n.endsWith(`ms`)?r:n.endsWith(`s`)?r*1e3:r:t}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
